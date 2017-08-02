@@ -34,7 +34,7 @@
    for the XBox 360. Others are xqemu and the XBox/Chihiro driver in MAME, which are both quite
    complete, since they both use LLE, but as a result both are also quite slow.
   
-## XBox harware
+## XBox hardware
    The main XBox hardware components are: a 733MHz Pentium 3 CPU, a NV2A GPU, and an MCPX APU.
 
 ## XBox Kernel (BIOS)
