@@ -8,7 +8,7 @@
    by the fact we run code on the native CPU) and improve compatability by using Hybrid emulation of
    various XBox hardware components.
 
-#Glossary of terms used in this project:
+# Glossary of terms used in this project:
 
 ## LLE
    Low Level Emulation, a technique in which an emulated piece of software is executed by way of
