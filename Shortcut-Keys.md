@@ -1,5 +1,3 @@
-Shortcut Keys
----
 Here's the shortcut keys you can use with Cxbx-Reloaded software.
 
 * ESC - Close emulation.
