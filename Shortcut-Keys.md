@@ -4,6 +4,7 @@ Here's the shortcut keys you can use with Cxbx-Reloaded software.
 * F5  - Start emulating xbe title.
 * F6  - Stop emulating xbe title.
 * F8  - Open console debug command prompt. (Type "help" without the quote to see list of commands.)
+* F9  - Enable push buffer break. (Currently is not in used)
 * F10 - Toggle faux fullscreen.
 * F11 - Switch between normal graphic, wireframe, and point.
 * F12 - Toggle push buffer debugging.
