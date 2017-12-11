@@ -38,6 +38,7 @@ Finally we are ready to download the nxdk! Run these commands:
 Done! You might want to compile a test program to check if everything is working correctly:
 
 `cd samples/0ldskoo1`
+
 `make`
 
 
