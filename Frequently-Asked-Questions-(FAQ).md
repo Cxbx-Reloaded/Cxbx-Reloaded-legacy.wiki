@@ -7,7 +7,7 @@ That is the most straightforward method, though there are more methods that make
 
 Methods such as DVD2Xbox or other similar tools are *not* recommended due to their tendency to make modifications to the Xbe file (region check/anti-piracy bypasses - this is not needed for Cxbx-Reloaded and may cause issues).
 ### Can't I just download games?
-
+Downloading copies of games - even ones that you own a disc of is illegal. The Cxbx-Reloaded developers and contributors will not provide support for these pirated copies, please do not submit bug reports of them.
 ### How do I install and use a dashboard?
 
 ### Where are save files stored?
