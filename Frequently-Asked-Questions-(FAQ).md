@@ -13,6 +13,8 @@ Downloading copies of games - even ones that you own a disc of is illegal. The C
 ### How do I install and use a dashboard?
 
 ### Where are save files stored?
+Save files are stored inside the Partition1 folder of Cxbx-Reloaded's Emudisk:
+%appdata%\Cxbx-Reloaded\EmuDisk\Partition1\ 
 
 ### Why don't the save files from my Xbox work?
 Xbox saves are encrypted and require a key from the actual console to use - unfortunately there is currently no easy way to get these keys from your Xbox.
