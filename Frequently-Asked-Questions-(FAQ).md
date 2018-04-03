@@ -17,7 +17,7 @@ Save files are stored inside the Partition1 folder of Cxbx-Reloaded's Emudisk:
 %appdata%\Cxbx-Reloaded\EmuDisk\Partition1\ 
 
 ### Why don't the save files from my Xbox work?
-Xbox saves are encrypted and require a key from the actual console to use - unfortunately there is currently no easy way to get these keys from your Xbox.
+Xbox saves are encrypted and require a key from the actual console to use - unfortunately there is currently no easy way to get this key from your Xbox.
 
 ### A game was working before, but when I updated Cxbx-Reloaded it no longer works?
 
