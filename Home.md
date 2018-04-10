@@ -1,4 +1,4 @@
-![Logo](https://user-images.githubusercontent.com/5341136/38530480-5a8ccf98-3c30-11e8-8cc7-69e1d362ff92.png)
+![Logo](https://user-images.githubusercontent.com/5341136/38530607-0d4af218-3c31-11e8-874d-951982a98340.png)
 
 ## Welcome to the Cxbx-Reloaded wiki!
 
