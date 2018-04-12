@@ -42,7 +42,7 @@ If this does not help, please report the issue in our [game compatibility tracke
 ***
 
 ### How do I run games in a higher resolution such as 720p, 1080p, or 4K?
-There are multiple options to run games in higher resolution in Cxbx-Reloaded, though, most of them require hacks made by the user, are because of this not officially supported by Cxbx-Reloaded:
+There are multiple options to run games in higher resolution in Cxbx-Reloaded, though, most of them require hacks made by the user, and because of this not officially supported by Cxbx-Reloaded:
 * Patching the .xbe (xbox executable) file of the game to change values related to the resolution.
 
 * Using an external program or script (like CheatEngine) to inject and changes values inside a Cxbx-Reloaded process. (when the emulator is running)
