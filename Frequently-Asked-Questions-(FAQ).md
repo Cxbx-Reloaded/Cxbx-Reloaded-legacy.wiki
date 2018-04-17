@@ -1,3 +1,16 @@
+### How do I download specific Cxbx-Reloaded builds?
+
+For manual download from specific day/commit from AppVeyor by clicking the checkmark icon from github, follow this steps.
+
+Go to this link: https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/commits/master
+Scroll all the way down to see the latest commit
+Look for checkmark icon next to date, select it.
+Select release configure if you're not a developer.
+Select Artifacts tab.
+Click the zip file to download.
+
+***
+
 ### How do I dump/extract my games?
 The recommended method is to insert your game disk into a modded Xbox and directly transfer the files off the disc via FTP (usually in the /D/ directory) using a program such as [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/). Ensure the disc is clean and your Xbox's DVD drive is in working order.
 
