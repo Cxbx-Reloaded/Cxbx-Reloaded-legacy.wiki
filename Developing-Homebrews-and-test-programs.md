@@ -1,3 +1,3 @@
-To develop homebrews and test programs for CxBx-Reloaded you should use the opensource nxdk.
+To develop homebrew and test programs for Cxbx-Reloaded you should use the open source nxdk.
 
-The full installation guide was moved here: https://github.com/xqemu/nxdk/wiki/Installing-the-nxdk 
+The full installation guide has moved **[here](https://github.com/xqemu/nxdk/wiki/Installing-the-nxdk)**.
