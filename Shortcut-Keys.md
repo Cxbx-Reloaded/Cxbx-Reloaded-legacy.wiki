@@ -8,5 +8,3 @@ Here are the shortcut keys you can use in Cxbx-Reloaded:
 * F10 / Alt + ENTER - Toggle faux/fake/windowed fullscreen.
 * F11 - Switch between normal, wireframe, and point graphics.
 * F12 - Toggle push buffer debugging.
-
-TODO: Find all known hotkeys to put in up above.
