@@ -2,7 +2,7 @@
 
 Cxbx-Reloaded is developed in C++ using [Microsoft Visual Studio 2017 Community](https://www.visualstudio.com/downloads/).
 
-The older 2015 version works too.
+The older 2015 version might work too.
 
 ## Debugging during emulation
 
