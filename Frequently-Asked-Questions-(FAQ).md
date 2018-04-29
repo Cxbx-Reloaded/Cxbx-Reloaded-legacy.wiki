@@ -89,7 +89,7 @@ Also see:
 
 Due to the variance in work and hacking knowledge required for each game, there isn't one tutorial we can provide that would apply to every game.
 
-If you are inexperienced and want a simple way to change resolution that will work for most games, it is best to wait for an official option within the emulator.
+If you are inexperienced and want a simple way to change resolution that will work for most games, it is best to wait for an official option within the emulator. [#1109](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1109)
 
 ***
 
