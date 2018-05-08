@@ -8,6 +8,7 @@
 **Development**
 * [Cxbx Reloaded overview](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Cxbx-Reloaded-overview)
 * [Developer notes](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Developer-notes)
+* **NEW** [Child Process Debugging](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Child-Process-Debugging)
 * [Developing Homebrews and test programs](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Developing-Homebrews-and-test-programs)
 * [HLE v2 Database Method](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/HLE-v2-Database-Method)
 * [Maintaining OOVPAs for HLE function detection](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Maintaining-OOVPAs-for-HLE-function-detection)
