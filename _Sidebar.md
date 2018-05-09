@@ -13,6 +13,7 @@
 * [HLE v2 Database Method](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/HLE-v2-Database-Method)
 * [Maintaining OOVPAs for HLE function detection](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Maintaining-OOVPAs-for-HLE-function-detection)
 * [OOVPA sorting](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/OOVPA-sorting)
+* [Updating a sub moduled Git repository](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Updating-a-sub-moduled-Git-repository)
 
 **Other links**
 * [Game Compatibility Wiki](https://github.com/Cxbx-Reloaded/game-compatibility/wiki)
