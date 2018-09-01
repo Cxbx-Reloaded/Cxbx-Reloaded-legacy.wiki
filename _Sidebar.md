@@ -19,3 +19,4 @@
 * [Game Compatibility Wiki](https://github.com/Cxbx-Reloaded/game-compatibility/wiki)
 
 **Fan-Art**
+* [Drawing](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/DRAWING)
