@@ -75,6 +75,8 @@ There are multiple ways to run games in a higher resolution on Cxbx-Reloaded.
 
 Most of them require hacks made by a user, and because of this not officially supported by Cxbx-Reloaded:
 
+* **NEW!** dgVoodoo upscale method: [Read the method here](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method).
+
 * Patching the .xbe (xbox executable) file of the game to change values related to the resolution with a program like [OgXHD](http://bmkeyscom.ipage.com/marvelousmirth/ogxhd.html) or [HxD](https://mh-nexus.de/en/hxd/).
 
 * Using an external program or script like [Cheat Engine](http://cheatengine.org/) to inject and change values inside the Cxbx-Reloaded process while the emulator is running.
