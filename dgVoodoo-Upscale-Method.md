@@ -27,7 +27,7 @@ For ability to have better upscale than Cxbx-Reloaded's upscale hack method. You
   * We do not accept issue reports when using any third-party programs that altered Cxbx-Reloaded internally in any method, including dgVoodoo.
   * Modern monitors does not support 640x480 resolution and will output an error of `IDirect3D::CreateDevice failed`.
     * except dgVoodoo will take over and upscale of given resolution from **dgVoodoo.conf** file directly for you with the steps given above.
-  * You do not need Cxbx-Reloaded's upscale hack at all.
+  * You do not need Cxbx-Reloaded's upscale hack method at all.
   * When stop emulation, you will need to restart cxbx.exe in order to start new emulation.
 
 ***
