@@ -2,7 +2,7 @@ This gives you better upscaling than Cxbx-Reloaded's native upscaling.
 
 **Note: Games without widescreen support are still stretched**
 
-You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) then put two files in the same folder as `cxbx.exe`, `D3D9.dll` *(can be found in MS > x86 in the zip)* and `dgVoodooCpl.exe`.
+You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) and put `dgVoodooCpl.exe` and `/MS/x86/D3D9.dll` in the same folder as `cxbx.exe`.
 
 * Open dgVoodooCpl.exe and make the following changes:
    * **General tab**
@@ -33,6 +33,6 @@ You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVood
 
 **REMARKS**
   * We do not accept issue reports when using any third-party programs that alter Cxbx-Reloaded in any way, including dgVoodoo2.
-  * You do not need Cxbx-Reloaded's native upscaling. Using it in combination with dgVoodoo2's will cause issues.
-  * When stopping emulation, you will need to restart cxbx.exe in order to start new emulation.
-    * dgVoodoo2 is not the cause of the issue. "Exclusive Fullscreen Mode" is not stable when Alt+Tabbing out or using a hotkey to stop the emulation.
+  * Using Cxbx-Reloaded's native upscaling in combination with dgVoodoo2's will cause issues.
+  * After stopping emulation, you may need to press F6 in order to start new emulation.
+    * *dgVoodoo2 is not the cause of this issue. "Exclusive Fullscreen Mode" is not stable when Alt+Tabbing out or using a hotkey to stop the emulation.*
