@@ -8,7 +8,7 @@ You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVood
    * **General tab**
      * Adapter(s) to use / enable: **Your graphics card or integrated graphics**
    * **DirectX tab**
-     * VRAM: **Same amount that's in your GPU. Check with dxdiag.**
+     * VRAM: **1024 MB (or higher, untested)**
      * Resolution: **Change to your monitor's native resolution**
      * dgVoodoo Watermark: **untick after confirmation that dgVoodoo2 is working**
 
@@ -34,5 +34,5 @@ You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVood
 **REMARKS**
   * We do not accept issue reports when using any third-party programs that alter Cxbx-Reloaded in any way, including dgVoodoo2.
   * Using Cxbx-Reloaded's native upscaling in combination with dgVoodoo2's will cause issues.
-  * After stopping emulation, you may need to press F6 in order to start new emulation.
+  * After stopping emulation, you may need to restart Cxbx-Reloaded to start a new emulation again.
     * *dgVoodoo2 is not the cause of this issue. "Exclusive Fullscreen Mode" is not stable when Alt+Tabbing out or using a hotkey to stop the emulation.*
