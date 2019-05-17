@@ -2,7 +2,7 @@ This gives you better upscaling than Cxbx-Reloaded's native upscaling.
 
 **Note: Games without widescreen support are still stretched**
 
-You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) and put `dgVoodooCpl.exe` and `/MS/x86/D3D9.dll` in the same folder as `cxbx.exe`.
+You need to download [dgVoodooWIP##.zip](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) and put `dgVoodooCpl.exe` and `D3D9.dll (from /MS/x86)` in the same folder as `cxbx.exe`.
 
 * Open dgVoodooCpl.exe and make the following changes:
    * **General tab**
