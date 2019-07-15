@@ -73,13 +73,17 @@ There are multiple ways to run games in a higher resolution on Cxbx-Reloaded.
 
 Most of them require hacks made by a user, and because of this not officially supported by Cxbx-Reloaded:
 
-* **NEW!** dgVoodoo upscale method: [Read the method here](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method).
+
+* **NEW!** Changing the `Display Resolution` option in the Video settings. (**RECOMMENDED**)
+  * As of [pull request #1655](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1655), internal upscale method is fully functional. (Available in latest development build at this time.)
+  * You can also use increase the value in `Render Resolution` option to upscale higher quality. However the graphic will downscale to fit in your given display resolution.
+  * NOTE: It is require to disable the host backbuffer hack option or otherwise the upscale method will not be apply during emulation.
+
+* dgVoodoo upscale method: [Read the method here](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method).
 
 * Patching the .xbe (xbox executable) file of the game to change values related to the resolution with a program like [OgXHD](http://bmkeyscom.ipage.com/marvelousmirth/ogxhd.html) or [HxD](https://mh-nexus.de/en/hxd/).
 
 * Using an external program like [Cheat Engine](http://cheatengine.org/) to change values inside the Cxbx-Reloaded process while the emulator is running.
-
-* Changing the `Video Resolution` option in the Video settings. (Least compatible/working method)
 
 Also see:
 * http://ps2wide.net/xbox.html
