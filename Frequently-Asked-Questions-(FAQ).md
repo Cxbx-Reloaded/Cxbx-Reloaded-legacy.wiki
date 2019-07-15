@@ -71,13 +71,14 @@ If that doesn't help, please report the issue to the appropriate tracker:
 ### How do I run games in a higher resolution such as 720p, 1080p, 1440p, or 4K?
 There are multiple ways to run games in a higher resolution on Cxbx-Reloaded.
 
-Most of them require hacks made by a user, and because of this not officially supported by Cxbx-Reloaded:
-
+Officially supported by Cxbx-Reloaded's internal upscale:
 
 * **NEW!** Changing the `Display Resolution` option in the Video settings. (**RECOMMENDED**)
   * **NOTE: Disable the host backbuffer hack option is a requirement or otherwise the upscale method will not be apply during emulation.**
   * As of [pull request #1655](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1655), internal upscale method is fully functional. (Available in latest development build at this time.)
   * You can also use increase the value in `Render Resolution` option to upscale higher quality. However, the graphic will downscale to fit in your given display resolution.
+
+Although, there are hacks made by a user, and because of this is not officially supported by Cxbx-Reloaded:
 
 * dgVoodoo upscale method: [Read the method here](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method).
 
