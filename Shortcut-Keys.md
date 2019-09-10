@@ -3,7 +3,7 @@
 * F6  - Stop emulating xbe title.
 * F7  - Load dashboard (if installed)
 * F8  - Toggle print info to console/file. (Type "help" without the quote to see list of commands.)
-* F9  - Enable push buffer break. (Currently unused)
+* F9  - Toggle framerate unlock hack.
 * F10 / Alt + ENTER - Toggle faux/fake/windowed fullscreen.
 * F11 - Switch between normal, wireframe, and point graphics.
 * F12 - Toggle push buffer debugging.
