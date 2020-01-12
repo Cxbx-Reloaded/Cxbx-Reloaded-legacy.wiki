@@ -2,7 +2,7 @@
 
 * [Here.](https://ci.appveyor.com/api/projects/SoullessSentinel/cxbx-reloaded/artifacts/export/Release.zip?branch=develop&job=Configuration:%20Release&pr=false)
 
-***
+---
 
 ### How do I dump/extract my games?
 The recommended method is to insert your game disk into a modded Xbox and directly transfer the files off the disc via FTP (usually in the /D/ directory) using a program such as [FileZilla](https://filezilla-project.org/) or [WinSCP](https://winscp.net/). Ensure the disc is clean and your Xbox's DVD drive is in working order.
@@ -17,8 +17,7 @@ DVD2Xbox and other similar tools are *not* recommended due to their tendency to 
 
 _These are unneeded for Cxbx-Reloaded and may cause issues._
 
-***
-
+#
 ### Can't I just download games?
 Downloading copies of games including ones that you own a disc of is illegal.
 
@@ -26,77 +25,63 @@ _The Cxbx-Reloaded developers and contributors will not provide support for thes
 
 _Please do not submit bug reports of them._
 
-***
+---
 
 ### How do I install and use a dashboard?
 To install a dashboard, first, make sure to check the [compatibility page](https://github.com/Cxbx-Reloaded/game-compatibility/wiki/Dashboard-Compatibility#official-ms-dashboards). Once you've dumped it:
+  * Move all the files to `%AppData%\Cxbx-Reloaded\EmuDisk\Partition2\`
+  * Make sure xboxdash.xbe is located at the root of the Partition2 folder.
+  * Open Cxbx-Reloaded and select `File -> Open Dashboard` or press <kbd>F7</kbd> to launch the dashboard.
 
-* Move all the files to `%AppData%\Cxbx-Reloaded\EmuDisk\Partition2\`
-
-* Make sure xboxdash.xbe is located at the root of the Partition2 folder.
-
-* Open Cxbx-Reloaded and select `File -> Open Dashboard` or press `F7` to launch the dashboard.
-
-***
+---
 
 ### Where are save files stored?
 Save files are stored inside Partition1 of Cxbx-Reloaded's EmuDisk:
 
 `%AppData%\Cxbx-Reloaded\EmuDisk\Partition1\`
 
-***
+---
 
 ### Why don't the save files from my Xbox work?
 Xbox saves are encrypted and require a key from the actual console to use.
 
 There is currently no easy way to get this key from your Xbox.
 
-***
+---
 
 ### A game stopped working after I updated Cxbx-Reloaded
 Cxbx-Reloaded's AppData and/or settings may have been corrupted by an older version, and need to be reset:
-
-* Open Cxbx-Reloaded, go to `Settings -> Reset to Defaults`.
-
-* Close Cxbx-Reloaded, and delete the Cxbx-Reloaded folder in `%AppData%`.
+  * Open Cxbx-Reloaded, go to `Settings -> Reset to Defaults`.
+  * Close Cxbx-Reloaded, and delete the Cxbx-Reloaded folder in `%AppData%`.
 
 If that doesn't help, please report the issue to the appropriate tracker:
+  * [Game compatibility tracker](https://github.com/Cxbx-Reloaded/game-compatibility) for game-specific issues.
+  * [Cxbx-Reloaded issue tracker](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/issues) for everything else.
 
-* [Game compatibility tracker](https://github.com/Cxbx-Reloaded/game-compatibility) for game-specific issues.
+---
 
-* [Cxbx-Reloaded issue tracker](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/issues) for everything else.
+### How do I run games at higher resolutions or framerates?
+Due to the variance in work and hacking knowledge required for each game, there isn't one tutorial we can provide that would apply to every game. However, this should work for *most* games:
+  * Go to `Settings > Config Eeprom..` and check `NTSC 480p`.
+  * Set `Video Settings` to `Normal` or `Widescreen` depending on if you want 4:3 or 16:9.
+    * *Not all games support widescreen. Click [here](https://www.reddit.com/r/originalxbox/wiki/list_of_xbox_games_with_alternate_display_modes) for a list of widescreen games.*
+  * Go to `Settings > Config Video..` and set `Display Resolution` to the desired resolution.
+    * 60 hz is recommended unless you want above 60 fps and the game doesn't speed up with it.
+    * You can uncap the fps by pressing <kbd>F9</kbd> while a game is running.
+    * If you want the fps to be limited to your monitor's refresh rate (hz) you must check `Force VSync`.
+  * `Render Resolution` must be set above `1x (Native)` to work. For example:
+    * For `1920x1080`, the Render Resolution should be set to `3x (1920x1440)`.
 
-***
+Games that don't natively support widescreen require widescreen hacks. There are many ways of doing this:
+  * Patching the game's .xbe (xbox executable). This can be done automatically with [OgXHD](http://bmkeyscom.ipage.com/marvelousmirth/ogxhd.html), or manually with a hex editor like [HxD](https://mh-nexus.de/en/hxd/). Values, etc for manual patching can be found here:
+    * http://ps2wide.net/xbox.html
+    * [Archive of Xbox Widescreen Hacks thread from ASSEMbler Games](https://web.archive.org/web/20191112163918/https://assemblergames.com/threads/xbox-widescreen-hacks.68347/)
+  * [Cheat Engine](http://cheatengine.org/) can be used change values in the Cxbx-Reloaded process while the emulator is running.
 
-### How do I run games in a higher resolution such as 720p, 1080p, 1440p, or 4K?
-There are multiple ways to run games in a higher resolution on Cxbx-Reloaded.
+#
+  * ~~[dgVoodoo upscale method (DOES NOT WORK AS A WIDESCREEN HACK)](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method)~~ ***Not recommended.***
 
-Officially supported by Cxbx-Reloaded's internal upscale:
-
-* **NEW!** Changing the `Display Resolution` option in the Video settings. (**RECOMMENDED**)
-  * **NOTE: Disable the host backbuffer hack option is a requirement or otherwise the upscale method will not be apply during emulation.**
-  * As of [pull request #1655](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1655), internal upscale method is fully functional. (Available in latest development build at this time.)
-  * You can also use increase the value in `Render Resolution` option to upscale higher quality. However, the graphic will downscale to fit in your given display resolution.
-
-Although, there are hacks made by a user, and because of this is not officially supported by Cxbx-Reloaded:
-
-* dgVoodoo upscale method: [Read the method here](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/dgVoodoo-Upscale-Method).
-
-* Patching the .xbe (xbox executable) file of the game to change values related to the resolution with a program like [OgXHD](http://bmkeyscom.ipage.com/marvelousmirth/ogxhd.html) or [HxD](https://mh-nexus.de/en/hxd/).
-
-* Using an external program like [Cheat Engine](http://cheatengine.org/) to change values inside the Cxbx-Reloaded process while the emulator is running.
-
-Also see:
-* http://ps2wide.net/xbox.html
-
-* https://assemblergames.com/threads/xbox-widescreen-hacks.68347
-
-
-Due to the variance in work and hacking knowledge required for each game, there isn't one tutorial we can provide that would apply to every game.
-
-If you are inexperienced and want a simple way to change resolution that will work for most games, it is best to wait for a better option within the emulator.
-
-***
+---
 
 ### What are the LLE options for? Should I enable them?
 LLE stands for [Low Level Emulation](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Overview-of-the-project-&-Glossary-of-terms#lle).
@@ -115,7 +100,7 @@ As of PRs [#1572](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1572) and 
 There are other Xbox emulation projects that are focused entirely on the LLE approach, like [XQEMU](http://xqemu.org) and [MAME](https://www.mamedev.org/).
 Due to a lack of kernel emulation in those projects, you will need ROM files from a physical Xbox. Cxbx-Reloaded is easier to use, because it has kernel emulation and does not require these files.
 
-***
+---
 
 ### What is LTCG (Link-Time Code Generation)?
 LTCG is an optimization technique that may be applied to games, especially later in the Xbox's lifespan.
@@ -130,7 +115,7 @@ Supporting LTCG isn't impossible for HLE, just incredibly awkward/difficult. Som
 
 For more terminology and definitions, see the _[Overview of the project & Glossary of terms](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Overview-of-the-project-&-Glossary-of-terms)_ page.
 
-***
+---
 
 ### What is that green square in the upper right of the window?
 This is the light that would normally be on the front of the Xbox.
