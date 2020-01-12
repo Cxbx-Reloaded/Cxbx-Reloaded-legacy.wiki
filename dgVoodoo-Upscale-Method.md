@@ -1,7 +1,8 @@
-**Note: Games without widescreen support are still stretched.**
+# **This has been made obsolete by Cxbx-Reloaded's internal upscaling. It is recommended to use that instead.**
 
-You need to download [the latest version of dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) and put `dgVoodooCpl.exe` and `D3D9.dll (from /MS/x86)` in the same folder as `cxbx.exe`.
+***Using dgVoodoo can result in worse performance.***
 
+Download [the latest version of dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2.html) and put `dgVoodooCpl.exe` and `D3D9.dll (from \MS\x86)` in the same folder as `cxbx.exe`.
 * Open dgVoodooCpl.exe and make the following changes:
    * **General tab**
      * Adapter(s) to use / enable: **Your graphics card or integrated graphics**
@@ -25,11 +26,11 @@ You need to download [the latest version of dgVoodoo2](http://dege.freeweb.hu/dg
    * Use Exclusive Fullscreen Mode: **tick**
    * Force VSync: **tick** (Optional unless you don't want screen tearing)
    * Click **Accept** to save the changes.
-* Launch your favorite title then enjoy the upscale mode! 😉
+* Launch your favorite title and enjoy the upscale mode! 😉
 
-***
+---
 
-**REMARKS**
+**REMARKS:**
   * We do not accept issue reports when using any third-party programs that alter Cxbx-Reloaded in any way, including dgVoodoo2.
   * Using Cxbx-Reloaded's native upscaling in combination with dgVoodoo2's will cause issues.
   * After stopping emulation, you may need to restart Cxbx-Reloaded to start a new emulation again.
