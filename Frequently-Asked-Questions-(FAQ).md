@@ -1,6 +1,7 @@
 ### Where do I download Cxbx-Reloaded builds?
-
-* [Here.](https://ci.appveyor.com/api/projects/SoullessSentinel/cxbx-reloaded/artifacts/export/Release.zip?branch=develop&job=Configuration:%20Release&pr=false)
+  * **[Release Builds](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/releases)**
+    * **WINE users will need to use `CxbxReloaded-Release-VS2017.zip` for it to run correctly.**
+  * *[Full build history](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/actions?query=workflow%3A%22GitHub+CI%22)*
 
 ---
 
