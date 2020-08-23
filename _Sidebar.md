@@ -15,6 +15,7 @@
   * [Maintaining OOVPAs for HLE function detection](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Maintaining-OOVPAs-for-HLE-function-detection)
   * [OOVPA sorting](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/OOVPA-sorting)
   * [Updating a sub moduled Git repository](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Updating-a-sub-moduled-Git-repository)
+  * [Rebase Line Ending Fix](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Rebase-Line-Ending-Fix)
 
 #
 **Other links:**
