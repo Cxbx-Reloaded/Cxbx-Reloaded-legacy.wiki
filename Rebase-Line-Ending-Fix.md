@@ -1,4 +1,4 @@
-### **NOTE: This page is currently drafted and will not work until pull request is merge into Cxbx-Reloaded's default branch.**
+### **NOTE: This page is currently drafted and will not work until [pull request #1946](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/1946) is merge into Cxbx-Reloaded's default branch.**
 
 Here are the instructions you should follow ensure there are no rebase conflict before rebase on top of Cxbx-Reloaded's default branch.
 
