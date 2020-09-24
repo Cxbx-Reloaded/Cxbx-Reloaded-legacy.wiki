@@ -1,4 +1,5 @@
 * ESC / Alt + F4 - Close emulation.
+* F3  - Clip the mouse cursor to the rendering window.
 * F5  - Start emulating xbe title.
 * F6  - Stop emulating xbe title.
 * F7  - Load dashboard (if installed)
