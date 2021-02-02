@@ -1,5 +1,5 @@
 ### Where do I download Cxbx-Reloaded builds?
-  * **[Release Builds](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/releases)**
+  * **[Release Builds](https://cxbx-reloaded.co.uk/download)**
     * **WINE users may need to use `CxbxReloaded-Release-VS2017.zip` for it to run correctly.**  
       Without winetricks requirement, launch or emulate title will not work properly.  
       Winetricks requirement are:
