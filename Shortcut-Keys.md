@@ -1,4 +1,5 @@
 * ESC / Alt + F4 - Close emulation.
+* F1  - \<reserved for ImGui overlay toggle key\>
 * F2  - Toggle old fixed function method. (Default: off, using HLSL fixed function)
 * F3  - Clip mouse cursor to the rendering window.
 * F5  - Start emulating xbe title.
