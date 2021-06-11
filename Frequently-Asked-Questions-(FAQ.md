@@ -1,1 +1,0 @@
-Did you mean [Frequently Asked Questions (FAQ)](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/wiki/Frequently-Asked-Questions-(FAQ))?
