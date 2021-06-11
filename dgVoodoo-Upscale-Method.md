@@ -17,7 +17,7 @@ Download [the latest version of dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/dgVo
        * Bilinear blit stretch: **tick**
        * Apply Phong shading when possible: **tick**
        * Fast video memory access (can improve performance, but also be unstable): **tick**
-       
+
    * Click **OK** to save the changes.
 
 * Open cxbx.exe then perform the changes below from `Settings > Config Video...` dialog:
