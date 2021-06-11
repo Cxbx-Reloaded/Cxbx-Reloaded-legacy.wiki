@@ -1,4 +1,4 @@
-[Home](wiki)
+[[Home]]
 ---
 **Usage:**
   * [Overview of the project & Glossary of terms](Overview-of-the-project-&-Glossary-of-terms)
