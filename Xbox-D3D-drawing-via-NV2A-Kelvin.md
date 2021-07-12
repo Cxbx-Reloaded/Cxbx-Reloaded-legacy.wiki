@@ -1,4 +1,4 @@
-Xbox D3D Drawing is performed via 4 Draw\*Vertices\* API's (and a few other cases, described below);
+Xbox D3D drawing is performed via 4 Draw\*Vertices\* API's (and a few other cases, described below);
 
 All 4 Draw*Vertices* API's have the two arguments (D3DPRIMITIVETYPE PrimitiveType, UINT VertexCount). Additionally:
 * One API has a StartVertex argument
