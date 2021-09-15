@@ -64,7 +64,7 @@ Cxbx-Reloaded's AppData and/or settings may have been corrupted by an older vers
   * Close Cxbx-Reloaded, and delete the Cxbx-Reloaded folder in `%AppData%`.
 
 If that doesn't help, please report the issue to the appropriate tracker:
-  * [Game compatibility tracker](https://github.com/Cxbx-Reloaded/game-compatibility) for game-specific issues.
+  * [Game compatibility tracker](https://cxbx-reloaded.co.uk/compatibility) for game-specific issues.
   * [Cxbx-Reloaded issue tracker](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/issues) for everything else.
 
 ---
