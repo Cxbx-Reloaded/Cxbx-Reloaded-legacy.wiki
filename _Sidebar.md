@@ -19,4 +19,4 @@
 
 #
 **Other links:**
-  * [Game Compatibility Wiki](https://github.com/Cxbx-Reloaded/game-compatibility/wiki)
+  * [Game Compatibility](https://cxbx-reloaded.co.uk/compatibility)
