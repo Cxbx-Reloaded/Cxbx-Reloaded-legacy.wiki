@@ -16,6 +16,7 @@
   * [[OOVPA sorting]]
   * [[Updating a sub moduled Git repository]]
   * [[Rebase Line Ending Fix]]
+  * [[Xbox D3D drawing via NV2A Kelvin]]
 
 #
 **Other links:**
