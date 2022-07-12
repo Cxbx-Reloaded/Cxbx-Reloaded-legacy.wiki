@@ -1,7 +1,7 @@
 ### Where do I download Cxbx-Reloaded builds?
   * **[Release Builds](https://cxbx-reloaded.co.uk/download)**
     * WINE users may need to use winetricks' for install:
-        * `vcrun2019` (possibility optional)
+        * `vcrun2019` (possibly optional)
         * `d3dcompiler_47` (required)
   * *[Full build history](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/actions?query=workflow%3A%22GitHub+CI%22)*
 
