@@ -17,7 +17,7 @@ EEPROM Settings
 - AV Region Incompatibility
   - Xbox hardware: Cause title(s) to display dirty disc error or the like.\
     Cxbx-Reloaded: Same as above.\
-    Solution: Warn the users of incompatibility AV Region usage. (Cxbx-Reloaded/pull/2408)
+    Solution: [Warn the users of incompatibility AV Region usage.](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded/pull/2408)
     - 007: Nightfire
       - Possible similar issue like The Warrior title has.
     - Grand Theft Auto: San Andreas
